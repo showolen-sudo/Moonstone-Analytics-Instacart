@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+silver/
+gold/
+output/
+.spark/
+*.parquet/
+.DS_Store
